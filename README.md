@@ -26,7 +26,9 @@ WS-ePro, UDP Custom, menu akun lengkap.
 
 ## Cara install
 
+~~~bash
 apt update && apt install -y wget unzip && wget -q https://github.com/kozel-pytack/kozel-vpn/releases/download/v4/autoscript-kozel-v4.zip && unzip -o autoscript-kozel-v4.zip && bash autoscript-kozel/install.sh
+~~~
 
 Installer akan nanya domain, lalu NS. Selesai install, ketik menu.
 
