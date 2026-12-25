@@ -10,6 +10,7 @@ WS-ePro, UDP Custom, menu akun lengkap.
 - Xray VMess / VLess / Trojan / Shadowsocks (WS & gRPC)
 - SlowDNS 3 varian: HC (HTTP Custom), 1F (DNSTT), ST (SuryaVPN)
 - SlowDNS mode Xray (tunnel bawa akun Xray WS/gRPC)
+- Mode Turbo KFD (SlowDNS cepat, aplikasi KOZEL VPN)
 - UDP Custom + UDP Mini
 - Menu akun: buat/hapus/renew/trial, limit IP, limit quota, autokill
 - Backup/restore akun lokal, auto backup harian
@@ -27,7 +28,7 @@ WS-ePro, UDP Custom, menu akun lengkap.
 ## Cara install
 
 ~~~bash
-apt update && apt install -y wget unzip && wget -q https://github.com/kozel-pytack/kozel-vpn/releases/download/v4/autoscript-kozel-v4.zip && unzip -o autoscript-kozel-v4.zip && bash autoscript-kozel/install.sh
+apt update && apt install -y wget unzip && wget -q https://github.com/kozel-pytack/kozel-vpn/releases/download/v5/autoscript-kozel-v5.zip && unzip -o autoscript-kozel-v4.zip && bash autoscript-kozel/install.sh
 ~~~
 
 Installer akan nanya domain, lalu NS. Selesai install, ketik menu.
