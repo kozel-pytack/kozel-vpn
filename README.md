@@ -12,6 +12,7 @@ WS-ePro, UDP Custom, menu akun lengkap.
 - SlowDNS mode Xray (tunnel bawa akun Xray WS/gRPC)
 - Mode Turbo KFD (SlowDNS cepat, aplikasi KOZEL VPN)
 - Mode Turbo KFD (SlowDNS cepat, aplikasi KOZEL VPN)
+- Mode Turbo KFD (SlowDNS cepat, aplikasi KOZEL VPN)
 - UDP Custom + UDP Mini
 - Menu akun: buat/hapus/renew/trial, limit IP, limit quota, autokill
 - Backup/restore akun lokal, auto backup harian
